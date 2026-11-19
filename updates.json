@@ -1,3 +1,13 @@
 {
-  "addons": {}
+  "addons": {
+    "gvolume@local": {
+      "updates": [
+        {
+          "version": "1.2",
+          "update_link": "https://github.com/aligck/FirefoxAddonUpdates/releases/download/gvolume-v1.2/gvolume-1.2.xpi",
+          "update_hash": "sha256:ca417f1bf690df8d3e27ee1328b3467e3f96f6f46fd6e4ac9df0fcc9e9329999"
+        }
+      ]
+    }
+  }
 }
