@@ -6,6 +6,11 @@
           "version": "1.2",
           "update_link": "https://github.com/aligck/FirefoxAddonUpdates/releases/download/gvolume-v1.2/gvolume-1.2.xpi",
           "update_hash": "sha256:ca417f1bf690df8d3e27ee1328b3467e3f96f6f46fd6e4ac9df0fcc9e9329999"
+        },
+        {
+          "version": "1.3",
+          "update_link": "https://github.com/aligck/FirefoxAddonUpdates/releases/download/gvolume-v1.3/gvolume-1.3.xpi",
+          "update_hash": "sha256:746a43422f320194a9095d331982e99b719b6a4b92d49fae13b7dd8002f58493"
         }
       ]
     }

@@ -9,7 +9,7 @@ Bu dosya release script'i tarafından otomatik güncellenir, elle düzenlemeyin.
 <!-- ADDONS:START -->
 | Eklenti | Sürüm | Tarih | İndir |
 |---|---|---|---|
-| GVolume | 1.2 | 2026-11-19 | [Kur](https://github.com/aligck/FirefoxAddonUpdates/releases/download/gvolume-v1.2/gvolume-1.2.xpi) | <!-- id:gvolume@local -->
+| GVolume | 1.3 | 2026-12-05 | [Kur](https://github.com/aligck/FirefoxAddonUpdates/releases/download/gvolume-v1.3/gvolume-1.3.xpi) | <!-- id:gvolume@local -->
 <!-- ADDONS:END -->
 
 ## Yeni bilgisayara kurulum
